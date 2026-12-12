@@ -30,7 +30,7 @@ Se requiere Node.js 20.19 o superior dentro de la versión 20, o Node.js 22.12 o
 - Controles → Ensayar: iniciar o pausar el cronómetro. No cambia automáticamente de diapositiva.
 - Controles → Guardar como PDF: imprimir o guardar las cinco diapositivas como PDF, sin controles ni notas.
 
-El material visible y las notas comparten el contenido de los Word. Las notas siguen el reparto de cinco personas. El guion para tres personas está en el Word correspondiente. Las duraciones son estimaciones que requieren ensayo: aproximadamente 9:18 y 9:08 respectivamente, a 115 palabras por minuto, incluidas las pausas previstas. El cronómetro marca la referencia de 9:18 y el límite de 10 minutos.
+El material visible y las notas comparten el contenido de los Word. Las notas siguen el reparto de cinco personas. El guion para tres personas está en el Word correspondiente. Las duraciones son estimaciones que requieren ensayo: aproximadamente 9:16 y 9:05 respectivamente, a 115 palabras por minuto, incluidas las pausas previstas. El cronómetro marca la referencia de 9:16 y el límite de 10 minutos.
 
 ## Editar y compilar
 

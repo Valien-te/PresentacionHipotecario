@@ -300,3 +300,8 @@ kbd { font: 12px 'Segoe UI', sans-serif; background: #e9e7df; border: 1px solid 
   .print-page .risk-sequence strong { font-size: 17px; }
   .print-page .closing-line { font-size: 17px; margin-top: 31px; padding-top: 22px; }
 }
+
+.good-practices { margin-top: 19px; max-width: 1370px; font-size: clamp(12px, 1vw, 18px); line-height: 1.6; color: var(--muted); }
+.good-practices > span { display: block; font-size: 9px; letter-spacing: .14em; font-weight: 550; color: var(--accent); margin-bottom: 5px; }
+.conclusion-layout > .citation { margin-top: 20px; }
+@media print { .print-page .good-practices { font-size: 12px; margin-top: 15px; } .print-page .conclusion-layout > .citation { margin-top: 15px; } }
